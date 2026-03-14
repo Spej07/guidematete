@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guidemate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">GuideMate 🌴</div>
+    <nav>
+        <a href="#">Discover</a>
+        <a href="mytrips.html">My Trips</a>
+        <a href="#">Review</a>
+    </nav>
+    <div class="nav-right">
+    <a href="signinTouristAdmin.html" id="loginLink">
+        <button class="login-btn" id="loginBtn">Login</button>
+    </a>
+
+    <div class="profile-container" id="profileContainer" style="display:none;">
+        <img src="photos/vince.jfif" alt="Profile" class="profile-pic" id="profilePic">
+        <div class="dropdown-menu" id="dropdownMenu">
+            <div class="menu-arrow"></div>
+            <a href="profiletourist.html">Profile</a>
+           <a href="navigation.html">Navigation</a>
+            <a href="#">Messages</a>
+            <a href="#">Account info</a>
+            <hr>
+            <button type="button" class="sign-out-link" onclick="handleLogout()">Sign out</button>
+        </div>
+    </div>
+</div>
+</header>
+
+
+<section class="hero">
+    <h1>Where to?</h1>
+
+    <div class="tabs">
+        <button class="tab-btn active" data-type="locations">Locations</button>
+        <button class="tab-btn" data-type="guides">Tour Guides</button>
+    </div>
+
+    <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search locations...">
+    <button type="submit">Search</button>
+</div>
+</section>
+
+<section class="explore">
+    <h2 class="explore-heading" id="sectionTitle">Explore experiences near Cebu City</h2>
+    <p class="explore-subtitle">Can't-miss picks near you</p>
+    <div class="explore-scroll-wrap">
+        <button type="button" class="scroll-arrow scroll-arrow-left" id="scrollLeft" aria-label="Previous spots">←</button>
+        <div class="card-container" id="cardsContainer"></div>
+        <button type="button" class="scroll-arrow scroll-arrow-right" id="scrollRight" aria-label="Next spots">→</button>
+    </div>
+    <div class="see-more-container">
+        <a href="browse.html" class="see-more-btn">See More</a>
+    </div>
+</section>
+
+
+
+<section class="reviews">
+    <h2>What Travelers Say</h2>
+    <div class="review-grid" id="reviewContainer">
+        <div class="review-card">
+            <h3>Mark D.</h3>
+            <div class="stars">★★★★★</div>
+            <p>Amazing experience!</p>
+        </div>
+        </div>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <div class="footer-brand">
+            <h3>GuideMate</h3>
+            <p>Discover trusted local guides and unforgettable experiences around Cebu and beyond.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#">Discover</a>
+            <a href="browse.html">Browse Trips</a>
+            <a href="signinTouristAdmin.html">Login</a>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 GuideMate. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="logout_modal.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
